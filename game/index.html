@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Jepara United vs Bandengan FC — a small-sided soccer game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #101c26;
+    font-family: sans-serif;
+  }
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  }
+  canvas {
+    display: block;
+    width: min(1280px, 96vw);
+    height: auto;
+    border: 2px solid #2c4256;
+    border-radius: 8px;
+    background: #2fae4e;
+  }
+  p {
+    color: #b8c7d4;
+    font-size: 14px;
+    margin: 0;
+    text-align: center;
+  }
+  p b { color: #ffffff; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<p><b>Jepara United vs Bandengan FC</b> — WASD / arrows move &middot; SHIFT sprint &middot; X pass &middot; hold Z shoot &middot; R restart</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
